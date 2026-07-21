@@ -13,6 +13,9 @@ public class Employees{
     this.pf=pf;
     this.pt=pt;
   }
+  public String getId(){
+    return id;
+  }
   public String getName(){
     return name;
   }
@@ -41,31 +44,40 @@ public class Employees{
     return pt;
   }
   public void setName(String name){
-    this.name=name;
+    if(name!=null && !name.trim().isEmpty())
+      this.name=name;
   }
   public void setDepartment(String dept){
-    this.dept=dept;
+    if(dept!=null && !dept.trim().isEmpty())
+      this.dept=dept;
   }
   public void setDesignation(String desig){
-    this.desig=desig;
+    if(desig!=null && !desig.trim().isEmpty())
+      this.desig=desig;
   }
   public void setSalary(int salary){
-    this.salary=salary;
+    if(salary>=0)
+      this.salary=salary;
   }
   public void setHRA(int hra){
-    this.hra=hra;
+    if(hra>=0)
+      this.hra=hra;
   }
   public void setBonus(int bonus){
-    this.bonus=bonus;
+    if(bonus>=0)
+      this.bonus=bonus;
   }
-  public void getAllowance(int allowance){
-    this.allowance=allowance;
+  public void setAllowance(int allowance){
+    if(allowance>=0)
+      this.allowance=allowance;
   }
   public void setPF(int pf){
-    this.pf=pf;
+    if(pf>=0)
+      this.pf=pf;
   }
   public void setPT(int pt){
-    this.pt=pt;;
+    if(pt>=0)
+      this.pt=pt;;
   }
   
   @Override
