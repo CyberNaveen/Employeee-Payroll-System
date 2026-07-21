@@ -36,7 +36,7 @@ The system provides a fully functioning terminal interface supporting 7 core ope
 1. **Clone the repository:**
    ```bash
    git clone https://github.com
-   cd YOUR_REPOSITORY_NAME
+   cd Employeee-Payroll-System
    ```
 
 2. **Compile the Java source files:**
